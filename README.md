@@ -215,6 +215,7 @@ More information in CLAUDE.md and llms.txt.
 * [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - Makes taskbar transparent. ![Open-Source Software](/assets/opensource.svg)
 * [Wallpaper Engine](https://www.wallpaperengine.io/) - Animated wallpapers for you dekstop. ![paid]
 * [WindHawk](https://windhawk.net/) - A list of useful software Tweaks. [![Open-Source Software][oss]](https://github.com/ramensoftware/windhawk)
+** [WinHance](https://github.com/memstechtips/Winhance) - Customizes and optimizes Windows with tools for personalizing the taskbar, Start Menu, File Explorer, desktop, and system settings. [![Open-Source Software][oss]](https://github.com/memstechtips/Winhance)
 * [YASB](https://github.com/amnweb/yasb) - Creates customizable status bars. ![Open-Source Software](/assets/opensource.svg)
 * [ZBar](https://www.zhornsoftware.co.uk/archive/index.html#zbar) - Manages taskbars across multiple monitors.
 
